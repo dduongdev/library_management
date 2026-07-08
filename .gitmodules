@@ -1,0 +1,3 @@
+[submodule "services/cataloging-service"]
+	path = services/cataloging-service
+	url = https://github.com/dduongdev/cataloging-service.git
